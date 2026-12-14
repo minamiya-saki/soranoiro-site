@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>体験レッスン申し込み｜アトリエ・ソラノイロ</title>
+<meta name="description" content="「はじめての水彩」体験レッスン（2,500円・画材貸出込み）のお申し込み。カレンダーからご都合のよい日時を選んでください。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&amp;family=Klee+One:wght@600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Illustration & icon sprite -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+  <symbol id="i-palette" viewBox="0 0 120 100"><path d="M60 8C30 8 8 28 8 52c0 20 16 36 34 36 8 0 10-6 8-12-2-7 2-12 10-12h14c18 0 38-10 38-30C112 20 88 8 60 8z" fill="#FFF8EC" stroke="#364247" stroke-width="2.4" stroke-linejoin="round"/><circle cx="34" cy="42" r="8" fill="#F4A48E"/><circle cx="54" cy="25" r="8" fill="#F5CD6E"/><circle cx="80" cy="25" r="8" fill="#A8CFA6"/><circle cx="96" cy="46" r="8" fill="#7FB3CF"/><circle cx="31" cy="66" r="7" fill="#FFFFFF" stroke="#364247" stroke-width="2.2"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 80 80"><circle cx="40" cy="40" r="15" fill="#F5CD6E"/><g stroke="#F5CD6E" stroke-width="4" stroke-linecap="round"><path d="M40 6v10M40 64v10M6 40h10M64 40h10M16 16l7 7M57 57l7 7M64 16l-7 7M23 57l-7 7"/></g></symbol>
+  <symbol id="i-blob" viewBox="0 0 60 60"><path d="M30 6c10 0 14 8 20 12s6 16 0 22-12 14-22 12S8 44 8 34s8-28 22-28z" fill="currentColor"/></symbol>
+  <symbol id="i-blob-l" viewBox="0 0 620 520"><path d="M310 30c110-20 230 40 270 150s-10 230-120 280-250 50-330-20S-20 270 40 170 200 50 310 30z" fill="currentColor"/></symbol>
+  <symbol id="i-blob-m" viewBox="0 0 360 300"><path d="M180 20c80 0 160 50 165 130s-70 140-160 140S10 240 15 150 100 20 180 20z" fill="currentColor"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 120 120"><g transform="rotate(-40 60 60)"><rect x="54" y="6" width="12" height="62" rx="6" fill="#F5CD6E" stroke="#364247" stroke-width="2.4"/><rect x="52" y="66" width="16" height="12" fill="#BFD9E6" stroke="#364247" stroke-width="2.4"/><path d="M52 78h16c0 14-4 26-8 34-4-8-8-20-8-34z" fill="#F4A48E" stroke="#364247" stroke-width="2.4" stroke-linejoin="round"/></g></symbol>
+  <symbol id="i-sprout" viewBox="0 0 80 120"><path d="M40 115C40 80 38 50 44 10" stroke="#4E7D50" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M41 82c-14-2-24-12-26-24 14 0 24 10 26 24zM42 62c14-4 22-14 24-26-14 2-22 12-24 26zM43 40c-10-4-16-12-16-22 10 2 16 10 16 22z" fill="#A8CFA6" stroke="#4E7D50" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flower" viewBox="0 0 80 80"><g fill="#F4A48E" stroke="#364247" stroke-width="2.2"><circle cx="40" cy="19" r="12"/><circle cx="60" cy="35" r="12"/><circle cx="52" cy="59" r="12"/><circle cx="28" cy="59" r="12"/><circle cx="20" cy="35" r="12"/></g><circle cx="40" cy="41" r="9" fill="#F5CD6E" stroke="#364247" stroke-width="2.2"/></symbol>
+  <symbol id="i-cup" viewBox="0 0 100 100"><path d="M22 34h56l-6 54c-1 5-5 8-10 8H38c-5 0-9-3-10-8z" fill="#E3EFF5" stroke="#364247" stroke-width="2.4" stroke-linejoin="round"/><path d="M26 56c10-6 20 6 30 0s16-4 20-2" stroke="#7FB3CF" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="40" y="2" width="8" height="44" rx="4" fill="#A8CFA6" stroke="#364247" stroke-width="2.2" transform="rotate(12 44 24)"/><rect x="54" y="6" width="8" height="40" rx="4" fill="#F5CD6E" stroke="#364247" stroke-width="2.2" transform="rotate(-10 58 26)"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 2v6M12 16v6M2 12h6M16 12h6" stroke="#F4A48E" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-squiggle" viewBox="0 0 120 12"><path d="M3 7c12-6 22 4 34 0s22-6 34 0 22 4 34 0 10-2 12-2" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 32 24"><path d="M0 24V14C0 6 4 1 12 0v5c-4 1-6 4-6 8h6v11H0zm18 0V14c0-8 4-13 12-14v5c-4 1-6 4-6 8h6v11H18z" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></g></symbol>
+  <symbol id="i-line" viewBox="0 0 24 24"><path d="M12 4C7 4 3 7.2 3 11.2c0 3.6 3.2 6.6 7.5 7.1L10 21l4-2.9c4-.8 7-3.6 7-6.9C21 7.2 17 4 12 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-sunrise" viewBox="0 0 24 24"><g fill="none" stroke="#364247" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M5.6 5.6l2.1 2.1M3 12h3M18.4 5.6l-2.1 2.1M21 12h-3"/><circle cx="12" cy="14" r="5"/></g></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><g fill="none" stroke="#364247" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path d="M14 7l3 3"/></g></symbol>
+  <symbol id="i-smile" viewBox="0 0 24 24"><g fill="none" stroke="#364247" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 15c1 1 2.2 1.5 3.5 1.5s2.5-.5 3.5-1.5"/><path d="M9 10h.01M15 10h.01"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="#364247" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-rainbow" viewBox="0 0 400 8" preserveAspectRatio="none"><rect x="0" y="0" width="100" height="8" fill="#F4A48E"/><rect x="100" y="0" width="100" height="8" fill="#F5CD6E"/><rect x="200" y="0" width="100" height="8" fill="#A8CFA6"/><rect x="300" y="0" width="100" height="8" fill="#7FB3CF"/></symbol>
+</svg>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="site-header__inner">
+    <a href="index.html" class="brand">
+      <!-- TODO: replace with logo image -->
+      <span class="brand__logo">ロゴ</span>
+      <span class="brand__text">
+        <span class="brand__name">アトリエ・ソラノイロ</span>
+        <span class="brand__tag">大人のための水彩・スケッチ教室</span>
+      </span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="index.html#about">教室について</a>
+      <a href="index.html#course">コース・料金</a>
+      <a href="index.html#gallery">作品ギャラリー</a>
+      <a href="index.html#teacher">講師紹介</a>
+      <a href="index.html#faq">よくある質問</a>
+      <a href="index.html#access">アクセス</a>
+    </nav>
+    <button type="button" class="menu-btn" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="メニュー">
+    <a href="index.html">トップ<svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
+    <a href="index.html#about">教室について<svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
+    <a href="index.html#course">コース・料金<svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
+    <a href="index.html#gallery">作品ギャラリー<svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
+    <a href="index.html#teacher">講師紹介<svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
+    <a href="index.html#faq">よくある質問<svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
+    <a href="index.html#access">アクセス<svg aria-hidden="true"><use href="#i-chevron"/></svg></a>
+  </nav>
+</div>
+
+<main>
+
+<!-- Page title -->
+<section class="page-title">
+  <svg class="deco pc-only" aria-hidden="true" width="420" height="360" style="right: -60px; top: -80px; color: var(--sand)"><use href="#i-blob-m"/></svg>
+  <svg class="deco pc-only" aria-hidden="true" width="140" height="140" style="right: 16%; top: 80px"><use href="#i-brush"/></svg>
+  <svg class="deco pc-only" aria-hidden="true" width="64" height="64" style="right: 9%; bottom: 40px"><use href="#i-flower"/></svg>
+  <svg class="deco pc-only" aria-hidden="true" width="120" height="120" style="left: -40px; bottom: -50px; opacity: .6; color: var(--green)"><use href="#i-blob"/></svg>
+  <svg class="deco sp-only" aria-hidden="true" width="110" height="110" style="right: -30px; top: -24px; opacity: .6; color: var(--yellow)"><use href="#i-blob"/></svg>
+  <svg class="deco sp-only" aria-hidden="true" width="64" height="64" style="right: 16px; top: 54px"><use href="#i-brush"/></svg>
+  <div class="container page-title__inner">
+    <nav class="breadcrumb" aria-label="パンくずリスト">
+      <ol><li><a href="index.html">トップ</a></li><li aria-current="page">体験レッスン申し込み</li></ol>
+    </nav>
+    <span class="eyebrow">trial lesson</span>
+    <h1>「はじめての水彩」<br class="sp">体験レッスン</h1>
+    <p class="page-title__lead pc-only">カレンダーからご都合のよい日時を選んで、お申し込みください。画材はすべてお貸しするので、当日は手ぶらでお越しください。</p>
+    <p class="page-title__price sp-only"><strong>2,500</strong><span>円</span><small>画材貸出込み・手ぶらでOK</small></p>
+  </div>
+</section>
+
+<!-- Steps -->
+<div class="stepper-wrap">
+  <ol class="stepper" aria-label="お申し込みの流れ">
+    <li class="is-current" aria-current="step" data-step="1"><span>1</span>日程を選ぶ</li>
+    <li data-step="2"><span>2</span>お客さま情報</li>
+    <li data-step="3"><span>3</span>確認して送信</li>
+  </ol>
+</div>
+
+<!-- Entry form -->
+<form id="trial-form" class="trial-body" novalidate>
+  <div class="trial-main">
+
+    <!-- Calendar -->
+    <section class="panel" aria-labelledby="cal-title">
+      <div class="cal__head">
+        <h2 class="panel__title" id="cal-title"><span class="num" style="background: var(--tint-coral)">1</span>日にちを選ぶ</h2>
+        <div class="cal__nav">
+          <button type="button" class="round-btn" data-cal="prev" aria-label="前の月"><svg aria-hidden="true" style="transform: scaleX(-1)"><use href="#i-chevron"/></svg></button>
+          <span class="cal__month" id="cal-month" aria-live="polite"></span>
+          <button type="button" class="round-btn" data-cal="next" aria-label="次の月"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+        </div>
+      </div>
+      <div class="cal__grid" id="cal-grid"></div>
+      <div class="legend">
+        <span><i style="background: var(--sky)"></i>空きあり</span>
+        <span><i style="background: var(--accent)"></i>選択中</span>
+        <span><i style="border: 1px solid var(--field)"></i>レッスンなし</span>
+      </div>
+    </section>
+
+    <!-- Time -->
+    <section class="panel" aria-labelledby="slot-title">
+      <h2 class="panel__title" id="slot-title"><span class="num" style="background: var(--tint-yellow)">2</span>時間帯を選ぶ</h2>
+      <p class="panel__sub"><span data-bind="day">未選択</span> のレッスン</p>
+      <div class="slots" id="slots"></div>
+    </section>
+
+    <!-- Customer info -->
+    <section class="panel" aria-labelledby="info-title">
+      <h2 class="panel__title" id="info-title"><span class="num" style="background: var(--tint-green)">3</span>お客さま情報</h2>
+      <div class="fields">
+        <div class="field">
+          <label for="f-name">お名前 <span class="req">必須</span></label>
+          <input id="f-name" name="name" class="input" type="text" autocomplete="name" placeholder="例）水野 花子" required aria-describedby="f-name-err">
+          <p class="field__error" id="f-name-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-kana">ふりがな <span class="req">必須</span></label>
+          <input id="f-kana" name="kana" class="input" type="text" placeholder="例）みずの はなこ" required aria-describedby="f-kana-err">
+          <p class="field__error" id="f-kana-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-mail">メールアドレス <span class="req">必須</span></label>
+          <input id="f-mail" name="email" class="input" type="email" autocomplete="email" inputmode="email" placeholder="例）hanako@example.com" required aria-describedby="f-mail-err">
+          <p class="field__error" id="f-mail-err"></p>
+        </div>
+        <div class="field">
+          <label for="f-tel">電話番号 <span class="opt">任意</span></label>
+          <input id="f-tel" name="tel" class="input" type="tel" autocomplete="tel" inputmode="tel" placeholder="例）090-0000-0000">
+        </div>
+      </div>
+      <fieldset class="radios">
+        <legend>絵を描いた経験</legend>
+        <div class="radios__opts">
+          <label class="radio"><input type="radio" name="experience" value="学生時代以来" checked>学生時代以来</label>
+          <label class="radio"><input type="radio" name="experience" value="ほとんど描いたことがない">ほとんど描いたことがない</label>
+          <label class="radio"><input type="radio" name="experience" value="ときどき描いている">ときどき描いている</label>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label for="f-msg">ご質問・気になること <span class="opt">任意</span></label>
+        <textarea id="f-msg" name="message" class="input" rows="4" placeholder="不安なことがあれば、なんでもお書きください"></textarea>
+      </div>
+    </section>
+  </div>
+
+  <!-- Summary -->
+  <aside class="trial-aside">
+    <div class="summary">
+      <div class="summary__card">
+        <svg class="deco sp-only" aria-hidden="true" width="44" height="44" style="right: 14px; top: -16px"><use href="#i-flower"/></svg>
+        <h2>お申し込み内容</h2>
+        <dl>
+          <div class="pc-only"><dt>レッスン</dt><dd>はじめての水彩（体験）</dd></div>
+          <div><dt>日にち</dt><dd data-bind="day">未選択</dd></div>
+          <div><dt>時間</dt><dd data-bind="time">未選択</dd></div>
+          <div class="pc-only"><dt>持ち物</dt><dd>なし（手ぶらでOK）</dd></div>
+          <div class="sp-only"><dt>料金</dt><dd>2,500円（画材貸出込み）</dd></div>
+        </dl>
+        <div class="summary__total pc-only">
+          <span>料金</span>
+          <span><strong>2,500</strong>円 <small>画材貸出込み</small></span>
+        </div>
+      </div>
+      <p class="form-error" id="form-error" role="alert"></p>
+      <button type="submit" class="btn btn--primary btn--shadow">確認画面へ進む</button>
+      <p class="summary__note">送信後、確認のメールをお送りします。<br class="sp">届かない場合は公式LINEからご連絡ください。</p>
+    </div>
+    <div class="place pc-only">
+      <svg class="deco" aria-hidden="true" width="44" height="66" style="right: 18px; top: -26px"><use href="#i-sprout"/></svg>
+      <strong>教室の場所</strong>
+      <p>みどり野駅から徒歩7分、商店街の2階です。駐車場はないため、お車の方は近くのコインパーキングをご利用ください。</p>
+      <a href="index.html#access">アクセスを見る</a>
+    </div>
+  </aside>
+</form>
+
+<!-- Confirm view -->
+<div class="trial-body" id="confirm-view" hidden>
+  <div class="trial-main">
+    <section class="panel confirm" aria-labelledby="confirm-title" tabindex="-1">
+      <h2 class="panel__title" id="confirm-title">入力内容の確認</h2>
+      <p class="panel__sub">内容をご確認のうえ、「この内容で送信する」を押してください。</p>
+      <dl id="confirm-list"></dl>
+      <p class="form-error" id="send-error" role="alert"></p>
+      <div class="confirm__actions">
+        <button type="button" class="btn btn--outline" data-action="back">入力画面に戻る</button>
+        <button type="button" class="btn btn--primary btn--shadow" data-action="send">この内容で送信する</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- Done view -->
+<div class="trial-body" id="done-view" hidden>
+  <div class="trial-main">
+    <section class="panel done" aria-labelledby="done-title" tabindex="-1">
+      <svg aria-hidden="true" width="110" height="92"><use href="#i-palette"/></svg>
+      <h2 id="done-title">お申し込みありがとうございます</h2>
+      <p>確認のメールをお送りしました。<br>当日は手ぶらでお越しください。お会いできるのを楽しみにしています。</p>
+      <a href="index.html" class="btn btn--outline" style="height: 56px; padding: 0 32px">トップページへ戻る</a>
+    </section>
+  </div>
+</div>
+
+</main>
+
+<!-- Footer -->
+<svg class="rainbow" aria-hidden="true" preserveAspectRatio="none"><use href="#i-rainbow"/></svg>
+<footer class="site-footer site-footer--simple">
+  <div class="site-footer__inner">
+    <strong>アトリエ・ソラノイロ</strong>
+    <span>© アトリエ・ソラノイロ</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/trial.js"></script>
+</body>
+</html>
